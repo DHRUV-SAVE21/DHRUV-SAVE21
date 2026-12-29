@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi 👋, I'm Dhruv Save</h1>
 
-<p align="center"><strong>AI/ML enthusiast · UI/UX designer · App developer · Full-stack developer</strong></p>
+<p align="center"><strong>AI/ML enthusiast · Intelligent System · Gen AI · AI Full-stack developer</strong></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2700&amp;pause=1400&amp;color=9881EC&amp;center=true&amp;vCenter=true&amp;width=500&amp;lines=Tech+lover+%26+problem+solver;Exploring+AI+and+machine+learning;Building+mobile+apps+with+Flutter;Connecting+AI+agents+through+MCP;Building+backends+with+Python" alt="Tech lover and problem solver exploring AI/ML, Flutter, MCP and Python backends">
